@@ -1,189 +1,188 @@
 cv:
   name: Abdullah Al Noman
-  label: PhD Student
+  label: Ph.D. Student in Computer Science, Virginia Tech
   email: noman@vt.edu
   location: Blacksburg, VA
+  website: https://1alnoman.github.io
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: Ph.D. student developing computational methods for single-cell and spatial transcriptomics, with two years of industry experience building AI-driven analytics products.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: 1alnoman
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: abdullah-al-noman-494968265
+    - network: ORCID
+      username: 0000-0003-3738-264X
+    - network: X
+      username: noman34359
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Virginia Tech
+        location: Blacksburg, VA
+        url: https://cs.vt.edu/
+        area: Computer Science
+        studyType: Ph.D.
+        start_date: 2025-08
+        end_date: Present
         highlights:
-          - Description 1.
-          - Description 2.
+          - "GPA: 4.0/4.0"
+          - "Adviser: Dr. Palash Sashittal"
+          - "Research topic: Trajectory analysis in developmental cells from single-cell transcriptomics data."
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
+      - institution: Bangladesh University of Engineering and Technology (BUET)
+        location: Dhaka, Bangladesh
+        url: https://www.buet.ac.bd/
+        area: Computer Science and Engineering
+        studyType: B.Sc.
+        start_date: 2018-05
+        end_date: 2023-05
         highlights:
-          - Description 1.
-          - Description 2.
+          - "GPA: 3.83/4.0"
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Sashittal Lab, Department of Computer Science, Virginia Tech
+        position: Graduate Research Assistant
+        location: Blacksburg, VA
+        url: https://website.cs.vt.edu/people/faculty/palash-sashittal.html
+        start_date: 2025-12
+        end_date: Present
         highlights:
-          - Relativity
-          - Description 2.
+          - Implementing computational methods for finding regulatory effects on fate decisions using single-cell and spatial transcriptomics data.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Department of Computer Science, Virginia Tech
+        position: Graduate Teaching Assistant
+        location: Blacksburg, VA
+        url: https://cs.vt.edu/
+        start_date: 2025-08
+        end_date: 2026-12
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Fall 2026: CS 3414 Numerical Methods."
+          - "Fall 2025: CS 2104 Problem Solving in Computer Science. Facilitated lab sessions and held office hours, helping undergraduate students with fundamental data structures, algorithm design, and problem-solving techniques."
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: IQVIA
+        position: Software Development Engineer 2
+        location: Dhaka, Bangladesh
+        url: https://www.iqvia.com
+        start_date: 2025-04
+        end_date: 2025-08
+        summary: Contributed to the Orchestrated Analytics platform, a commercial solution providing brand performance analytics and insights for the life sciences industry.
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Participated in the end-to-end design and development of the AI Assistant, automating 60–70% of the manual effort previously required to generate brand performance insights.
+          - Used LangGraph to build and manage multi-agent workflows, replacing a basic prompt-based LLM feature with conversational, contextual data access for complex queries.
+          - Implemented multiple specialized agents, including a custom summarization node that cut model invocation costs by 80% on average.
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - company: IQVIA
+        position: Software Development Engineer 1
+        location: Dhaka, Bangladesh
+        url: https://www.iqvia.com
+        start_date: 2023-06
+        end_date: 2025-03
+        summary: Contributed to AI-driven recommendation generation for SaaS products, including Next Best Actions and Personalization Hub.
+        highlights:
+          - Redesigned the recommendation generation algorithm for Personalization Hub, making it 27x faster at generating recommendations from user preferences and subscription history.
+          - Worked with knowledge graphs to enable efficient, role-based data retrieval and insight generation for the Next Best platform.
+          - Re-architected both products to support 200 concurrent users with Kubernetes horizontal pod autoscaling, delivering validated insights to over 500 users.
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - company: Bangladesh University of Engineering and Technology (BUET)
+        position: Adjunct Lecturer
+        location: Dhaka, Bangladesh
+        url: https://www.buet.ac.bd/
+        start_date: 2023-11
+        end_date: 2024-04
+        highlights:
+          - Conducted sessional courses in Database, Compiler, Software Development, and Computer Programming, mentoring students through practical lab projects and hands-on learning sessions.
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: Sensitivity analysis of cell fate trajectories from single-cell transcriptomics
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - Abdullah Al Noman
+          - Palash Sashittal
+        publisher: Bioinformatics, 42(Supplement 2), btag473 (ECCB 2026 proceedings)
+        releaseDate: 2026-08-01
+        url: https://doi.org/10.1093/bioinformatics/btag473
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+      - title: "Histology images in spatial transcriptomics: a critical evaluation of their effectiveness in spatial domain detection"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+          - Abdullah Al Noman
+          - Asif Ajrof
+          - Md Abul Hassan Samee
+          - M Saifur Rahman
+        publisher: BMC Genomics, 27(1), 878
+        releaseDate: 2026-07-27
+        url: https://doi.org/10.1186/s12864-026-12830-8
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
+      - title: "ScribbleDom: using scribble-annotated histology images to identify domains in spatial transcriptomics data"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - Mohammad Nuwaisir Rahman (equal contribution)
+          - Abdullah Al Noman (equal contribution)
+          - Abir Mohammad Turza
+          - Mohammed Abid Abrar
+          - Md Abul Hassan Samee
+          - M Saifur Rahman
+        publisher: Bioinformatics, 39(10), btad594
+        releaseDate: 2023-09-26
+        url: https://doi.org/10.1093/bioinformatics/btad594
 
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+    Honors and Awards:
+      - title: IQVIA Impact Silver Award
+        date: 2025
+        awarder: IQVIA
+        summary: For impactful performance on an agentic AI application (BDT 39,000).
 
-    Languages:
-      - name: German
-        summary: "Native speaker"
+      - title: Incentive for Publication
+        date: 2024
+        awarder: BUET
+        url: https://www.buet.ac.bd/
+        summary: Financial incentive (BDT 40,000) for publishing ScribbleDom in Bioinformatics.
 
-      - name: English
-        summary: "Fluent"
+      - title: Research Grant
+        date: 2022
+        awarder: Research and Innovation Centre for Science and Engineering (RISE), BUET
+        url: https://rise.buet.ac.bd/
+        summary: BDT 79,421 for the project "A Novel Semi-Supervised Method for Segmenting Spatial Transcriptomics Data."
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - title: University Merit Scholarship
+        date: 2022
+        awarder: BUET
+        summary: For exceptional results during the senior year of university.
 
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+      - title: Dean's List
+        date: 2018
+        awarder: BUET
+        summary: For an average GPA of 3.75 or above in two consecutive regular terms of an academic year.
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+      - name: Mobile Banking System
+        url: https://github.com/Noman1705088/Bkash_by_us
+        summary: A mobile banking web app built with Python, Django, Oracle DB, HTML, and CSS, deliberately using raw SQL instead of Django's ORM to teach direct database programming.
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Multiplayer Creature-Battle Game
+        url: https://github.com/BDeshiDev/PokeProject
+        summary: A Pokémon-inspired Java/JavaFX game for teaching object-oriented programming, with multiplayer over Wi-Fi/LAN using Java sockets.
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Mancala AI
+        url: https://github.com/1alnoman/Mancala-Games-AI-Adverserial-searching
+        summary: An AI agent for Mancala using adversarial search (minimax with alpha–beta pruning), with difficulty adjustable through search depth.
+
+      - name: Hall Management System
+        url: https://github.com/NoshinUlfat/HMS
+        summary: A residence-hall management web app built with React.js, Express, and MongoDB.
+
+    Skills:
+      - name: Languages
+        icon: fa-solid fa-code
+        keywords: "C++, C, Java, Python, JavaScript"
+
+      - name: Bioinformatics & Data Science
+        icon: fa-solid fa-dna
+        keywords: "R (Seurat), Python (Scanpy, Pandas, NumPy, PyTorch), Linux, HPC/Slurm"
+
+      - name: AI & Agentic Workflows
+        icon: fa-solid fa-robot
+        keywords: "LangChain, LangGraph, Pinecone"
+
+      - name: Frameworks & Tools
+        icon: fa-solid fa-screwdriver-wrench
+        keywords: "FastAPI, Django, Flask, Microsoft SQL Server, Express, MongoDB, React"

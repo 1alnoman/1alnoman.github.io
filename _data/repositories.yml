@@ -1,14 +1,11 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - 1alnoman
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - 1alnoman/ScribbleDom
+  - sashittal-group/FateSens
+  - 1alnoman/Mancala-Games-AI-Adverserial-searching
+  - 1alnoman/Game-Genre-prediction
+  - 1alnoman/Scratch-implementation-CNN

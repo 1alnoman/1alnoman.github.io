@@ -6,7 +6,7 @@ subtitle: Ph.D. Student in Computer Science at <a href='https://cs.vt.edu/'>Virg
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: noman_profile.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Sashittal Lab</p>
